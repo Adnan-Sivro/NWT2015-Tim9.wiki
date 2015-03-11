@@ -21,6 +21,6 @@ efikasnosti našeg ovog infomacionog sistema.
 * Rooms and Facilities Module 
 * Food and Drinks Ordering 
 
-### Tech Stack:
+## Tech Stack:
 
 ![Tech Stack](http://pokit.org/get/img/03de535f9fbf67995f74ce0eb10e1ae8.jpg)
