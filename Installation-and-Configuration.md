@@ -1,16 +1,16 @@
 ## Glassfish and Java EE
 1. Download the newest Java EE: [Java EE 8u40](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) and install it
- * NOTE: do not install to program files folder as java has problems on windows with path finding if the path includes spaces between words, install both JDK and JRE in "C:\Java\" as parent folder, for example: **"C:\Java\jdk1.8.0_40\"** and **"C:\Java\jre1.8.0_40\"**
+ * NOTE: do not install to program files folder as java has problems on windows with path finding if the path includes spaces between words, install both JDK and JRE in **"C:\Java\"** as parent folder, for example: **"C:\Java\jdk1.8.0_40\"** and **"C:\Java\jre1.8.0_40\"**
 2. Download Glassfish from: [Glassfish 4.1](http://www.oracle.com/technetwork/java/javaee/downloads/java-ee-sdk-7-downloads-1956236.html) and extract it
  * extract glassfish to **"C:\Java\"** folder, path should be **"C:\Java\glassfish4\"** after extraction
-3. After installing Glassfish and Java we need to make sure that Glassfish is using the proper Java JDK. Go to C:\Java\glassfish4\glassfish\config\ folder and edit asenv.bat with a text editor, add the following line to the bottom of the file: **set AS_JAVA=C:\Java\jdk1.8.0_40**
+3. After installing Glassfish and Java we need to make sure that Glassfish is using the proper Java JDK. Go to **"C:\Java\glassfish4\glassfish\config\"** folder and edit asenv.bat with a text editor, add the following line to the bottom of the file: **set AS_JAVA=C:\Java\jdk1.8.0_40**
 4. Setting up JAVA_HOME variable in windows:
  * right click on **My Computer** ans select **Properties**
  * under the **Advanced** tab at the bottom click on **Environment Variables**
  * under **User Variables** click on **New** and enter the following:
    * Variable name: JAVA_HOME
     * Variable value: C:\Java\jdk1.8.0_40
-5. Download the following Glassfish configuration file [domain.xml](https://www.dropbox.com/s/u8ebfbrnlxnsn6i/domain.xml?dl=0) and place it in: **"C:\Java\glassfish4\glassfish\domains\domain1\config\"**, overwrtie the existing file
+5. Download the following Glassfish configuration file [domain.xml](https://www.dropbox.com/s/u8ebfbrnlxnsn6i/domain.xml?dl=0) and place it in: **"C:\Java\glassfish4\glassfish\domains\domain1\config\"**, overwrite the existing file
 
 
 ## MySql
