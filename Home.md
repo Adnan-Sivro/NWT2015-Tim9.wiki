@@ -13,9 +13,19 @@ efikasnosti našeg ovog infomacionog sistema.
 
 ## Modules:
 * Registration Module
+-Username(Required)
+-Password(Required and hashed)
+-Email(Required and format , only guest users confrim mail)
 * User Module
+-Profile acces
+-Reservation module acces
+-Food ordering module acces
 * Admin Module
+-User administration
+-Administration reservation
+-Administration of resources hotel
 * Image Gallery Module
+-
 * Location Module
 * Reservation Module 
 * Rooms and Facilities Module 
