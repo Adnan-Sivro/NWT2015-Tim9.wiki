@@ -12,24 +12,40 @@ efikasnosti našeg ovog infomacionog sistema.
 
 
 ## Modules:
-* Registration Module
--Username(Required)
--Password(Required and hashed)
--Email(Required and format , only guest users confrim mail)
-* User Module
--Profile acces
--Reservation module acces
--Food ordering module acces
-* Admin Module
--User administration
--Administration reservation
--Administration of resources hotel
-* Image Gallery Module
--
-* Location Module
-* Reservation Module 
-* Rooms and Facilities Module 
-* Food and Drinks Ordering 
+
+### Registration Module
+* Username(Required)
+* Password(Required and hashed)
+* Email(Required and format , only guest users confirm mail)
+
+### User Module
+* Profile access
+* Reservation module access
+* Food ordering module access
+
+### Admin Module
+* User administration
+* Administration reservation
+* Administration of resources hotel
+
+### Image Gallery Module
+
+### Location Module
+* Google Maps location
+* Info/Contact
+
+### Reservation Module 
+* Period of reservation
+* View available rooms and apartments
+* Extra services
+* Price
+* Editing reservations 
+
+### Rooms and Facilities Module 
+* View all rooms and facilities 
+
+### Food and Drinks Ordering 
+* Food ordering from the menu (Add, Edit, Remove, Submit)
 
 ## Tech Stack:
 
