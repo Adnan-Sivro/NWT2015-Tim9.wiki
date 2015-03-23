@@ -35,9 +35,16 @@
    * Variable name: Path
     * Variable value: %M2%
 
+# NodeJS and Angular JS
+1. Download [NodeJS](https://nodejs.org/) and install it
+2. Download [AngularJS](https://angularjs.org/) minified and zip version
+3. Create a new folder for AngularJS, copy the minified version in it and extract the zip version as well
 
 ## IntelliJ 
 1. Download [IntelliJ](https://www.jetbrains.com/idea/download/)
 2. Install it to any folder
 3. Maven should be configured automatically with IntelliJ if the M2_HOME variable was set correctly
-4. Spring plugin is enabled by default in IntelliJ
+4. To install NodeJS and AngularJS plugins go to **Settings > Plugins > Browse Repository**
+ * search for **NodeJS** and install the plugin
+ * search for **AngularJS** and install the plugin
+5. To enable AngularJS libraries follow [this guide](https://www.jetbrains.com/idea/help/using-angularjs.html#d568313e181)
