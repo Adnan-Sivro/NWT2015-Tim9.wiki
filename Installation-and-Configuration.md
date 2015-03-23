@@ -17,6 +17,7 @@
 1. Download [MySql](http://dev.mysql.com/downloads/windows/installer/)
 2. Install MySql
  * Choose **Developer Default** Setup Type, click **Next** whenever you can and click **Execute** at the end
+ * During server configuration set a password on root, dont leave it empty
 
 
 ## Maven
