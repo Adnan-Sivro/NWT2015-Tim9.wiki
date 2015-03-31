@@ -5,10 +5,11 @@
 * method POST
 * returns JSON
 
-### 1.2 Upadate user
-* upadate user
-* path "/users/updateUser"
-* method PUT
+### 1.2 Get user
+* Get user
+* path "/users/getUser"
+* method GET
+* returns JSON
 
 ### 1.3 Delete user
 * delete user
@@ -32,7 +33,6 @@
 * create new reservation
 * path "/reservations/createReservation"
 * method POST
-* returns JSON
 
 ### 4.2 Upadate reservation
 * upadate reservation
@@ -49,7 +49,6 @@
 * create new keycard
 * path "/keycards/createKeycard"
 * method POST
-* returns JSON
 
 ### 5.2 Upadate keycard
 * upadate keycard
@@ -66,7 +65,6 @@
 * create new image
 * path "/images/createImage"
 * method POST
-* returns JSON
 
 ### 6.2 Upadate image
 * upadate image
@@ -83,7 +81,6 @@
 * create new FoodOrder
 * path "/orders/createOrder"
 * method POST
-* returns JSON
 
 ### 7.2 Delete FoodOrder
 * delete FoodOrder
