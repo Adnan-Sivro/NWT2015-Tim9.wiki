@@ -90,19 +90,19 @@
 * path "/orders/deleteOrder"
 * method DELETE
 
-## 7. FoodMenu
-### 7.1 Create FoodMenu
+## 8. FoodMenu
+### 8.1 Create FoodMenu
 * create new FoodMenu
 * path "/menus/createMenu"
 * method POST
 * returns JSON
 
-### 7.2 Upadate FoodMenu
+### 8.2 Upadate FoodMenu
 * upadate FoodMenu
 * path "/menus/updateMenu"
 * method PUT
 
-### 7.3 Delete FoodMenu
+### 8.3 Delete FoodMenu
 * delete FoodMenu
 * path "/menus/deleteMenu"
 * method DELETE
